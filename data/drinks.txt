@@ -6,7 +6,7 @@ Coca Cola, Monday 19 October, 15:15
 Red Bull Peach Edition,Tuesday 20 October, 11:02
 Strawberry Boba, Tuesday 20 October, 20:02
 Red Bull Peach Edition, Wednesday 21 October, 15:53
-Robinsons Apple & Blackcurrent,	Wednesday 21 October,	19:35
+Robinsons Blackcurrent,	Wednesday 21 October,	19:35
 Red Bull Ice Edition, Thursday 22 October, 16:54
 Pepsi Max, Thursday 22 October, 21:02
 Hot Chocolate, Friday 23 October, 09:48
@@ -28,7 +28,7 @@ Red Bull Peach Edition, Tuesday 3 November, 11:02
 Pepsi Max, Tuesday 3 November, Tuesday 3 November, 21:41
 Robinsons Blackcurrent, Wednesday 4 November, 20:35
 Coca Cola Zero, Thursday 5 November, 19:33
-Hot Chocoloate, Friday 6 November, 9:30
+Hot Chocolate, Friday 6 November, 9:30
 Red Bull Ice Edition, Friday 6 November, 11:45
 Pepsi Max, Friday 6 November, 21:02
 Fanta Fruit Twist, Saturday 7 November, 20:15
