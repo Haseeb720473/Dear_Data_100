@@ -4,12 +4,17 @@ String [] date;
 String [] time;
 String [] uniquedrinks;
 String [] dates;
-PImage bottle;
+PImage img;
+ArrayList<bottle> bottles;
+int n = 0;
+int m = 0;
 void setup()
 {
-  size(210, 379);
-  bottle = loadImage ("bottle.png");
-  
+  size(700,500 );
+  img = loadImage ("bottle.png");
+  img.resize(70,50);
+  bottles = new ArrayList<bottle>();
+  bottles.add(new bottle(img, 100, 50));
   lines = loadStrings("drinks.txt");
   drinks = new String[lines.length];
   date = new String[lines.length];
@@ -29,11 +34,21 @@ void setup()
 }
 
 void draw() {
-  image(bottle,0,0);
-  println(uniquedrinks);
-  println(dates);
-
+  //println(uniquedrinks);
+  //println(dates);
+  //println(dates.length);
+  for (int i = 0; i<100; i++){
+    image(img,n,m); 
+    n =n+70; 
+    if (n>=width){
+      m =m+50;
+      n =0;
+    }
+    
+    
+  }
   noLoop();
+  
 }
 
 String[] sorting(String[] x, String[] y){
