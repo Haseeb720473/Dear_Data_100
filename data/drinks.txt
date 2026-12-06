@@ -3,10 +3,10 @@ Pepsi Max, Friday 16 October, 18:00
 Red Bull Ice Edition, Saturday 17 October, 16:38
 Red Bull Ice Edition, Monday 19 October, 11:06
 Coca Cola, Monday 19 October, 15:15
-Red Bull Peach Edition,Tuesday 20 October, 11:02
+Red Bull Peach Edition, Tuesday 20 October, 11:02
 Strawberry Boba, Tuesday 20 October, 20:02
 Red Bull Peach Edition, Wednesday 21 October, 15:53
-Robinsons Blackcurrent,	Wednesday 21 October,	19:35
+Robinsons Blackcurrent,	Wednesday 21 October, 19:35
 Red Bull Ice Edition, Thursday 22 October, 16:54
 Pepsi Max, Thursday 22 October, 21:02
 Hot Chocolate, Friday 23 October, 09:48
@@ -25,7 +25,7 @@ Diet Coca Cola, Sunday 1 November, 18:52
 Red Bull Ice Edition, Monday 2 November, 11:02
 Coca Cola Zero, Monday 2 November, 14:01
 Red Bull Peach Edition, Tuesday 3 November, 11:02
-Pepsi Max, Tuesday 3 November, Tuesday 3 November, 21:41
+Pepsi Max, Tuesday 3 November, 21:41
 Robinsons Blackcurrant, Wednesday 4 November, 20:35
 Coca Cola Zero, Thursday 5 November, 19:33
 Hot Chocolate, Friday 6 November, 9:30
@@ -54,13 +54,11 @@ Coca Cola Zero, Monday 23 November, 20:21
 Red Bull, Tuesday 24 November, 12:02
 Pepsi Max, Tuesday 24 November, 21:05
 Pepsi Max, Wednesday 25 November, 19:02
-Robinsons Blackcurrant, Thursday, 26 November, 22:31
+Robinsons Blackcurrant, Thursday 26 November, 22:31
 Red Bull Peach Edition, Friday 27 November, 11:30
 Coca Cola, Friday 27 November, 17:53
 Strawberry Boba, Saturday 28 November, 02:30
 Pepsi Max, Saturday 28 November, 19:45
 Red Bull Ice Edition, Monday 30 November, 11:09
 Coca Cola, Monday 30 November, 19:31
-Red Bull Peach Edition, Tuesday 1 December, 12;02
-
-
+Red Bull Peach Edition, Tuesday 1 December, 12:02

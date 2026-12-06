@@ -10,9 +10,9 @@ int n = 0;
 int m = 0;
 void setup()
 {
-  size(700,500 );
+  size(750, 750);
   img = loadImage ("bottle.png");
-  img.resize(70,50);
+  img.resize(70, 0);
   bottles = new ArrayList<bottle>();
   bottles.add(new bottle(img, 100, 50));
   lines = loadStrings("drinks.txt");
@@ -34,26 +34,20 @@ void setup()
 }
 
 void draw() {
-  //println(uniquedrinks);
-  //println(dates);
-  //println(dates.length);
-  for (int i = 0; i<100; i++){
-    image(img,n,m); 
-    n =n+70; 
-    if (n>=width){
+  for (int i = 0; i<dates.length; i++) {
+    image(img, n, m);
+    n =n+70;
+    if (n>=width) {
       m =m+50;
       n =0;
     }
-    
-    
   }
   noLoop();
-  
 }
 
-String[] sorting(String[] x, String[] y){
+String[] sorting(String[] x, String[] y) {
   int count =0;
-    for (int i = 1; i < x.length; i++) {
+  for (int i = 1; i < x.length; i++) {
 
     boolean found = false;
 
