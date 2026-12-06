@@ -10,7 +10,7 @@ int n = 0;
 int m = 0;
 void setup()
 {
-  size(750, 750);
+  size(700, 750);
   img = loadImage ("bottle.png");
   img.resize(70, 0);
   bottles = new ArrayList<bottle>();
@@ -34,11 +34,12 @@ void setup()
 }
 
 void draw() {
-  for (int i = 0; i<dates.length; i++) {
+  
+  for (int i = 0; i<drinks.length; i++) {
     image(img, n, m);
     n =n+70;
     if (n>=width) {
-      m =m+50;
+      m =m+70;
       n =0;
     }
   }
