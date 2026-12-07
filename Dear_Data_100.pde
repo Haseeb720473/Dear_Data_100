@@ -1,4 +1,5 @@
-String[] lines; //<>//
+int screen = 2; //<>//
+String[] lines;
 String [] drinks;
 String [] date;
 String [] time;
@@ -11,7 +12,7 @@ int n = 0;
 int m = 0;
 void setup()
 {
-  size(700, 750);
+  size(700, 700);
   img = loadImage ("bottle.png");
   pepsiM = loadImage ("pepsi_max.png");
   pepsiM.resize(70, 0);
@@ -60,7 +61,55 @@ void setup()
 }
 
 void draw() {
+  if(screen == 2){
+  visual();
+  }
+  else{
+  background(255);
+  }
+    
+  noLoop();
+}
+
+
+String[] sorting(String[] x, String[] y) {
+  int count =0;
+  for (int i = 1; i < x.length; i++) {
+
+    boolean found = false;
+
+    for (int j = 0; j < count; j++) {
+
+      if (x[i].equals(y[j])) {
+        found = true;
+      }
+    }
+
+    if (found == false) {
+      y[count] = x[i];
+      count++;
+    }
+  }
+  return subset(y, 0, count);
+}
+void keyPressed(){
+  if(key =='1'){
+  screen = 1;
+  }
+  
+  if (key =='2'){
+  screen = 2;
+  m = 0;
+  n = 0;
+   
+  }
+  redraw();
+}
+  
+void visual(){
   for (int i = 0; i<drinks.length; i++) {
+  if (drinks[i].equals("Nothing")) {
+  image(img, n, m);};
   if (drinks[i].equals("Pepsi Max")) {
   image(pepsiM, n, m);};
   if (drinks[i].equals("Red Bull Ice Edition")) {
@@ -90,27 +139,5 @@ void draw() {
       m =m+70;
       n =0;
     }
-  noLoop();
 }
-}
-
-String[] sorting(String[] x, String[] y) {
-  int count =0;
-  for (int i = 1; i < x.length; i++) {
-
-    boolean found = false;
-
-    for (int j = 0; j < count; j++) {
-
-      if (x[i].equals(y[j])) {
-        found = true;
-      }
-    }
-
-    if (found == false) {
-      y[count] = x[i];
-      count++;
-    }
-  }
-  return subset(y, 0, count);
 }

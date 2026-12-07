@@ -1,6 +1,15 @@
+Red Bull Peach Edition, Monday 12 October, 11:04
+Coca Cola, Monday 12 October, 15:55
+Red Bull Ice Edition, Tuesday 13 October, 11:55
+Pepsi Max, Tuesday 13 October, 20:21
+Millionaire Shake, Tuesday 13 October, 23:04
+Red Bull, Wednesday 14 October, 16:45
+Coca Cola Zero, Wednesday 14 October, 20:55
+Pepsi Max, Thursday 15 October, 22:11
 Red Bull, Friday 16 October, 11:04
 Pepsi Max, Friday 16 October, 18:00
 Red Bull Ice Edition, Saturday 17 October, 16:38
+Nothing, Sunday 18 October, 00:00
 Red Bull Ice Edition, Monday 19 October, 11:06
 Coca Cola, Monday 19 October, 15:15
 Red Bull Peach Edition, Tuesday 20 October, 11:02
@@ -9,10 +18,15 @@ Red Bull Peach Edition, Wednesday 21 October, 15:53
 Robinsons Blackcurrant,	Wednesday 21 October, 19:35
 Red Bull Ice Edition, Thursday 22 October, 16:54
 Pepsi Max, Thursday 22 October, 21:02
+Strawberry Boba, Thursday 22 October, 23:45
 Hot Chocolate, Friday 23 October, 09:48
 Red Bull, Friday 23 October, 11:31
 Pepsi Max, Friday 23 October, 20:26
+Nothing, Saturday 24 October, 00:00
+Nothing, Sunday 25 October, 00:00
 Red Bull Peach Edition, Monday 26 October, 11:02
+Coca Cola, Monday 26 October, 15:55
+Coca Cola Zero, Monday 26 October, 20:36
 Red Bull Ice Edition, Tuesday 27 October, 11:01
 Pepsi Max, Tuesday 27 October, 19:02
 Millionaire Shake, Tuesday 27 October, 21:45
@@ -21,6 +35,7 @@ Pepsi Max, Thursday 29 October, 21:03
 Hot Chocolate, Friday 30 October, 09:37
 Red Bull, Friday 30 October, 11:15
 Pepsi Max, Friday 30 October, 21:30
+Nothing, Saturday 31 October, 00:00
 Diet Coca Cola, Sunday 1 November, 18:52
 Red Bull Ice Edition, Monday 2 November, 11:02
 Coca Cola Zero, Monday 2 November, 14:01
@@ -28,19 +43,23 @@ Red Bull Peach Edition, Tuesday 3 November, 11:02
 Pepsi Max, Tuesday 3 November, 21:41
 Robinsons Blackcurrant, Wednesday 4 November, 20:35
 Coca Cola Zero, Thursday 5 November, 19:33
+Millionaire Shake, Thursday 5 November, 22:24
 Hot Chocolate, Friday 6 November, 9:30
 Red Bull Ice Edition, Friday 6 November, 11:45
 Pepsi Max, Friday 6 November, 21:02
 Fanta Fruit Twist, Saturday 7 November, 20:15
+Nothing, Sunday 8 November, 00:00
 Coca Cola Zero, Monday 9 November, 20:13
 Red Bull Ice Edition, Tuesday 10 November, 16:15
 Pepsi Max, Tuesday 10 November, 21:05
 Red Bull Peach Edition, Wednesday 11 November, 16:52
 Robinsons Blackcurrant, Wednesday 11 November, 21:32
 Red Bull, Thursday 12 November, 16:21
+Strawberry Boba, Thursday 12 November, 23:04
 Red Bull Peach Edition, Friday 13 November, 15:55
 Pepsi Max, Friday 13 November, 20:55
 Coca Cola, Saturday 14 November, 19:14
+Nothing, Sunday 15 October, 00:00
 Red Bull Peach Edition, Monday 16 November, 11:04
 Coca Cola, Monday 16 November, 15:02
 Red Bull Ice Edition, Tuesday 17 November, 11:03
@@ -49,16 +68,33 @@ Pepsi Max, Wednesday 18 November, 20:25
 Red Bull Peach Edition, Thursday 19 November, 19:53
 Red Bull Ice Edition, Friday 20 November, 11:03
 Pepsi Max, Saturday 21 November, 21:05
+Nothing, Sunday 22 October, 00:00
 Red Bull Peach Edition, Monday 23 November, 11:15
 Coca Cola Zero, Monday 23 November, 20:21
 Red Bull, Tuesday 24 November, 12:02
 Pepsi Max, Tuesday 24 November, 21:05
 Pepsi Max, Wednesday 25 November, 19:02
+Millionaire Shake, Wednesday 25 November, 23:02
 Robinsons Blackcurrant, Thursday 26 November, 22:31
 Red Bull Peach Edition, Friday 27 November, 11:30
 Coca Cola, Friday 27 November, 17:53
 Strawberry Boba, Saturday 28 November, 02:30
 Pepsi Max, Saturday 28 November, 19:45
+Nothing, Sunday 29 October, 00:00
 Red Bull Ice Edition, Monday 30 November, 11:09
 Coca Cola, Monday 30 November, 19:31
 Red Bull Peach Edition, Tuesday 1 December, 12:02
+Red Bull Ice Edition, Wednesday 2 December, 16:55
+Pepsi Max, Wednesday 2 December, 19:02
+Millionaire Shake, Wednesday 2 December, 23:54
+Pepsi Max, Thursday 3 December, 22:04
+Red Bull Peach Edition, Friday 4 December, 15:55
+Robinsons Blackcurrant, Friday 4 December, 21:04
+Strawberry Boba, Friday 4 December, 23:15
+Coca Cola Zero, Saturday 5 December, 18:04
+Pepsi Max, Saturday 5 December, 22:42
+Strawberry Boba, Saturday 5 December, 23:45
+Coca Cola Zero, Sunday 6 December, 19:25
+Red Bull Ice Edition, Monday 7 December, 11:03
+Coca Cola Zero, Monday 7 December, 12:30
+Coca Cola, Monday 7 December, 15:59
