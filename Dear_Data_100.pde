@@ -13,6 +13,10 @@ int m = 0;
 void setup()
 {
   size(700, 700);
+  background(255);
+  textSize(26);
+  textAlign(LEFT, CENTER);
+
   img = loadImage ("bottle.png");
   pepsiM = loadImage ("pepsi_max.png");
   pepsiM.resize(70, 0);
@@ -41,7 +45,6 @@ void setup()
 
   img.resize(70, 0);
   bottles = new ArrayList<bottle>();
-  bottles.add(new bottle(img, 100, 50));
   lines = loadStrings("drinks.txt");
   drinks = new String[lines.length];
   date = new String[lines.length];
@@ -61,13 +64,48 @@ void setup()
 }
 
 void draw() {
-  if(screen == 2){
-  visual();
+  bottles.clear();
+
+  if (screen == 2) {
+    background(255);
+    visual();
+    for (bottle b : bottles) {
+      b.display();
+    }
+  } else {
+    background(255);
+    bottles.add(new bottle(img, 30, 70));
+    bottles.add(new bottle(pepsiM, 30, 140));
+    bottles.add(new bottle(rbIce, 30, 210));
+    bottles.add(new bottle(rbPeach, 30, 280));
+    bottles.add(new bottle(rb, 30, 350));
+    bottles.add(new bottle(cola, 30, 420));
+    bottles.add(new bottle(straw, 30, 490));
+    bottles.add(new bottle(robins, 350, 70));
+    bottles.add(new bottle(choco, 350, 140));
+    bottles.add(new bottle(shake, 350, 210));
+    bottles.add(new bottle(colaD, 350, 280));
+    bottles.add(new bottle(colaZ, 350, 350));
+    bottles.add(new bottle(fanta, 350, 420));
+    for (bottle b : bottles) {
+      b.display();
+    }
+    fill(0);
+
+    text("Nothing", 100, 110);
+    text("Pepsi Max", 100, 180);
+    text("Red Bull Ice Edition", 100, 250);
+    text("Red Bull Peach Edition", 100, 320);
+    text("Red Bull", 100, 390);
+    text("Coca Cola", 100, 460);
+    text("Strawberry Boba", 100, 530);
+    text("Robinsons Blackcurrant", 420, 110);
+    text("Hot Chocolate", 420, 180);
+    text("Millionaire Shake", 420, 250);
+    text("Diet Coca Cola", 420, 320);
+    text("Coca Cola Zero", 420, 390);
+    text("Fanta Fruit Twist", 420, 460);
   }
-  else{
-  background(255);
-  }
-    
   noLoop();
 }
 
@@ -92,52 +130,64 @@ String[] sorting(String[] x, String[] y) {
   }
   return subset(y, 0, count);
 }
-void keyPressed(){
-  if(key =='1'){
-  screen = 1;
+void keyPressed() {
+  if (key =='1') {
+    screen = 1;
   }
-  
-  if (key =='2'){
-  screen = 2;
-  m = 0;
-  n = 0;
-   
+
+  if (key =='2') {
+    screen = 2;
+    m = 0;
+    n = 0;
   }
   redraw();
 }
-  
-void visual(){
+
+void visual() {
   for (int i = 0; i<drinks.length; i++) {
-  if (drinks[i].equals("Nothing")) {
-  image(img, n, m);};
-  if (drinks[i].equals("Pepsi Max")) {
-  image(pepsiM, n, m);};
-  if (drinks[i].equals("Red Bull Ice Edition")) {
-  image(rbIce, n, m);};
-  if (drinks[i].equals("Red Bull Peach Edition")) {
-  image(rbPeach, n, m);};
-  if (drinks[i].equals("Red Bull")) {
-  image(rb, n, m);};
-  if (drinks[i].equals("Coca Cola")) {
-  image(cola, n, m);};
-  if (drinks[i].equals("Strawberry Boba")) {
-  image(straw, n, m);};
-  if (drinks[i].equals("Robinsons Blackcurrant")) {
-  image(robins, n, m);};
-  if (drinks[i].equals("Hot Chocolate")) {
-  image(choco, n, m);};
-  if (drinks[i].equals("Millionaire Shake")) {
-  image(shake, n, m);};
-  if (drinks[i].equals("Diet Coca Cola")) {
-  image(colaD, n, m);};
-  if (drinks[i].equals("Coca Cola Zero")) {
-  image(colaZ, n, m);};
-  if (drinks[i].equals("Fanta Fruit Twist")) {
-  image(fanta, n, m);}; 
+    if (drinks[i].equals("Nothing")) {
+      bottles.add(new bottle(img, n, m));
+    };
+    if (drinks[i].equals("Pepsi Max")) {
+      bottles.add(new bottle(pepsiM, n, m));
+    };
+    if (drinks[i].equals("Red Bull Ice Edition")) {
+      bottles.add(new bottle(rbIce, n, m));
+    };
+    if (drinks[i].equals("Red Bull Peach Edition")) {
+      bottles.add(new bottle(rbPeach, n, m));
+    };
+    if (drinks[i].equals("Red Bull")) {
+      bottles.add(new bottle(rb, n, m));
+    };
+    if (drinks[i].equals("Coca Cola")) {
+      bottles.add(new bottle(cola, n, m));
+    };
+    if (drinks[i].equals("Strawberry Boba")) {
+      bottles.add(new bottle(straw, n, m));
+    };
+    if (drinks[i].equals("Robinsons Blackcurrant")) {
+      bottles.add(new bottle(robins, n, m));
+    };
+    if (drinks[i].equals("Hot Chocolate")) {
+      bottles.add(new bottle(choco, n, m));
+    };
+    if (drinks[i].equals("Millionaire Shake")) {
+      bottles.add(new bottle(shake, n, m));
+    };
+    if (drinks[i].equals("Diet Coca Cola")) {
+      bottles.add(new bottle(colaD, n, m));
+    };
+    if (drinks[i].equals("Coca Cola Zero")) {
+      bottles.add(new bottle(colaZ, n, m));
+    };
+    if (drinks[i].equals("Fanta Fruit Twist")) {
+      bottles.add(new bottle(fanta, n, m));
+    };
     n =n+70;
     if (n>=width) {
       m =m+70;
       n =0;
     }
-}
+  }
 }
