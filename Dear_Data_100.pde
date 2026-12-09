@@ -71,6 +71,7 @@ void draw() {
     visual();
     for (bottle b : bottles) {
       b.display();
+      
     }
   } else {
     background(255);
